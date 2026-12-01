@@ -1,2 +1,10 @@
 # Perplexity-Lite
 Perplexity Lite using Langgraph, Tavily, and GPT-4.
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Building agents for a company? See [Agentic AI Solutions](https://aianytime.net/business/agentic-ai-solutions), or read [AI guardrails best practices](https://aianytime.net/blog/ai-guardrails-best-practices).
